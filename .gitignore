@@ -29,3 +29,6 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+
+# Non needed scripts or standalone features for the experiment but inside the test
+gta-experiment-tracker/
