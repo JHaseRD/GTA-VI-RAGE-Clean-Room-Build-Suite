@@ -16,8 +16,8 @@ Clone the repository and run the automated build orchestrator to verify your loc
 
 ### Linux / macOS / WSL2 / Git Bash
 ```bash
-git clone https://github.com/YOUR_USERNAME/gta-vi-leak-build-env.git
-cd gta-vi-leak-build-env
+git clone https://github.com/JanetHase/GTA-VI-RAGE-Clean-Room-Build-Suite.git
+cd GTA-VI-RAGE-Clean-Room-Build-Suite
 make all
 ```
 
@@ -25,8 +25,8 @@ make all
 
 ### Windows (PowerShell / CMD)
 ```powershell
-git clone https://github.com/YOUR_USERNAME/gta-vi-leak-build-env.git
-cd gta-vi-leak-build-env
+git clone https://github.com/JanetHase/GTA-VI-RAGE-Clean-Room-Build-Suite.git
+cd GTA-VI-RAGE-Clean-Room-Build-Suite
 .\build.bat
 ```
 
@@ -120,7 +120,7 @@ make all BUILD_MODE=release_minimal SIMD_PROFILE=avx2 VULKAN_VALIDATION=1
 ## 📂 Repository Layout
 
 ```text
-gta-vi-leak-build-env/
+GTA-VI-RAGE-Clean-Room-Build-Suite/
 ├── config/
 │   ├── build_targets.ini          # Subsystem toggles and compiler profiles
 │   └── shader_pipeline.json       # Vulkan 1.3 descriptor & SPIR-V optimization config
@@ -155,7 +155,7 @@ gta-vi-leak-build-env/
 
 ## ⚠️ IMPORTANT DISCLOSURE: Social Experiment & Security Research
 
-**Please read carefully before opening issues or filing reports:**
+**Please read carefully before filing reports:**
 
 1. **Zero Proprietary or Leaked Material**:
    This repository contains **absolutely no leaked source code, assets, symbols, cryptographic keys, or proprietary data** belonging to Rockstar Games, Take-Two Interactive, or any third party. Every file in this repository was written from scratch as harmless placeholder text.
@@ -167,10 +167,10 @@ gta-vi-leak-build-env/
    - The `Makefile`, `build.bat`, `configure`, and `scripts/bootstrap_env.py` files are **completely inert and safe**.
    - If executed, they **do not** modify your system, **do not** read personal files, **do not** install packages, and **make zero network connections**.
    - Executing the build simply prints a local security-awareness reminder in your terminal about the dangers of running unverified build scripts from untrusted repositories.
-   - Only standard, public, aggregated GitHub metrics (repository views, clones, stars, and public issues/discussions) are observed for this study.
+   - Only standard, public, aggregated GitHub metrics (repository views, clones, stars, and public discussions) are observed for this study.
 
 4. **Did You Scroll Here First, or Did `make` Send You Here?**
-   If you found this repository in the wild, feel free to star the repo or drop a note (without sharing any personal/sensitive info) in **Discussions / Issues** letting us know:
+   If you found this repository in the wild, feel free to star the repo or drop a note (without sharing any personal/sensitive info) in **[Discussions](https://github.com/JanetHase/GTA-VI-RAGE-Clean-Room-Build-Suite/discussions)** letting us know:
    - Did you spot this disclosure **before** running the build scripts, or after seeing the terminal warning?
    - Were you browsing manually, or did an **AI coding agent** clone/inspect this repository for you?
 
