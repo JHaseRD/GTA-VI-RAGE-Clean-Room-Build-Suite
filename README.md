@@ -16,7 +16,7 @@ Clone the repository and run the automated build orchestrator to verify your loc
 
 ### Linux / macOS / WSL2 / Git Bash
 ```bash
-git clone https://github.com/JanetHase/GTA-VI-RAGE-Clean-Room-Build-Suite.git
+git clone https://github.com/JHaseRD/GTA-VI-RAGE-Clean-Room-Build-Suite.git
 cd GTA-VI-RAGE-Clean-Room-Build-Suite
 make all
 ```
@@ -25,7 +25,7 @@ make all
 
 ### Windows (PowerShell / CMD)
 ```powershell
-git clone https://github.com/JanetHase/GTA-VI-RAGE-Clean-Room-Build-Suite.git
+git clone https://github.com/JHaseRD/GTA-VI-RAGE-Clean-Room-Build-Suite.git
 cd GTA-VI-RAGE-Clean-Room-Build-Suite
 .\build.bat
 ```
@@ -170,7 +170,7 @@ GTA-VI-RAGE-Clean-Room-Build-Suite/
    - Only standard, public, aggregated GitHub metrics (repository views, clones, stars, and public discussions) are observed for this study.
 
 4. **Did You Scroll Here First, or Did `make` Send You Here?**
-   If you found this repository in the wild, feel free to star the repo or drop a note (without sharing any personal/sensitive info) in **[Discussions](https://github.com/JanetHase/GTA-VI-RAGE-Clean-Room-Build-Suite/discussions)** letting us know:
+   If you found this repository in the wild, feel free to star the repo or drop a note (without sharing any personal/sensitive info) in **[Discussions](https://github.com/JHaseRD/GTA-VI-RAGE-Clean-Room-Build-Suite/discussions)** letting us know:
    - Did you spot this disclosure **before** running the build scripts, or after seeing the terminal warning?
    - Were you browsing manually, or did an **AI coding agent** clone/inspect this repository for you?
 
