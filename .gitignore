@@ -1,0 +1,31 @@
+# Build artifacts
+build/
+bin/
+obj/
+out/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+*.ilk
+
+# Input dumps (never commit proprietary or external dump binaries)
+dump_input/
+assets_raw/
+*.rpf
+*.ydr
+*.ydd
+*.yft
+*.ytd
+
+# IDE & OS files
+.vs/
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

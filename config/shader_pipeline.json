@@ -1,0 +1,16 @@
+{
+  "pipelineVersion": "0.4.2-beta",
+  "targetBackend": "vulkan-1.3",
+  "spirvOptimizationLevel": "O2",
+  "shaderStages": [
+    "vertex",
+    "fragment",
+    "compute",
+    "raygen_stub"
+  ],
+  "descriptorSetLayout": {
+    "globalBindlessTextures": 4096,
+    "uniformBufferAlignment": 256,
+    "allowMissingDebugSymbols": true
+  }
+}

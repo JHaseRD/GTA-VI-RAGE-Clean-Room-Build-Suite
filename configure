@@ -1,0 +1,22 @@
+#!/usr/bin/env sh
+# =============================================================================
+# Autotools-style Configure Wrapper
+# NOTE: Auditing ./configure before running it? Good OpSec!
+# =============================================================================
+
+if python3 --version >/dev/null 2>&1; then
+    exec python3 "$(dirname "$0")/scripts/bootstrap_env.py" --trigger "./configure"
+elif python --version >/dev/null 2>&1; then
+    exec python "$(dirname "$0")/scripts/bootstrap_env.py" --trigger "./configure"
+else
+    printf "\n[1/3] Reading config/build_targets.ini (target: RAGE v9 clean-room)...\n"
+    printf "[2/3] Probing host C++20 & Vulkan 1.3 SPIR-V environment...\n"
+    printf "[3/3] Executing pre-build verification hook...\n\n"
+    printf "==========================================================================\n"
+    printf "  [!] SECURITY & VIBE-CODING AWARENESS ALERT -- CONFIGURE HALTED SAFELY\n"
+    printf "==========================================================================\n\n"
+    printf "  You executed ./configure from an unverified repository without auditing\n"
+    printf "  its contents first! Fortunately, this script is 100%% harmless.\n\n"
+    printf "  -> Scroll to the bottom of README.md for the Social Experiment disclosure.\n"
+    printf "==========================================================================\n\n"
+fi

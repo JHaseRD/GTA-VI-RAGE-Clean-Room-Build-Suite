@@ -1,0 +1,16 @@
+name: Clean-Room Stub Validation
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+
+jobs:
+  validate-stubs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify C++20 stub syntax
+        run: g++ -std=c++20 -Wall -Wextra -Iinclude src/main_reconstructor.cpp -o /tmp/reconstructor_stub
