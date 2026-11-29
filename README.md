@@ -1,4 +1,4 @@
-# GTA VI Leak — Clean-Room Build & Asset Reconstruction Suite
+# GTA VI RAGE Clean-Room Build Suite
 
 ![Build Status](https://img.shields.io/badge/build-passing-brightgreen)
 ![C++ Standard](https://img.shields.io/badge/C%2B%2B-20-blue)
